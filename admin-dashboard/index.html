@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="dashboard.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-content">
+    <h1>Admin Dashboard</h1>
+  </div>
+</header>
+
+<section class="container metrics">
+  <div class="grid">
+    <div class="card metric-card">
+      <h3>120</h3>
+      <p>Pedidos realizados</p>
+    </div>
+
+    <div class="card metric-card">
+      <h3>85</h3>
+      <p>Clientes ativos</p>
+    </div>
+
+    <div class="card metric-card">
+      <h3>R$ 12.400</h3>
+      <p>Faturamento mensal</p>
+    </div>
+  </div>
+</section>
+
+<section class="container chart-container">
+  <div class="card">
+    <h2>Vendas por mês</h2>
+    <canvas id="salesChart"></canvas>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
